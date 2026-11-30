@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+venv/
+.env
+*.mp4
+*.csv
+!accident_report.csv
+yolov8n.pt
