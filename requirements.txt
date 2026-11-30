@@ -3,3 +3,4 @@ ultralytics>=8.0
 opencv-python-headless>=4.8
 numpy>=1.23
 pandas>=1.5
+lap
