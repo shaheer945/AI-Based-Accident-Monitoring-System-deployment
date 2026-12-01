@@ -1,1 +1,2 @@
-libgl1 - creates the file with the first line
+libgl1
+libglib2.0-0
